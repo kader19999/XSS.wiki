@@ -76,9 +76,31 @@ Donc voici à quoi  se ressemble le job obtenu:
 
 ![JOB CI_CD](https://github.com/kader19999/XSS/assets/144103372/5ed0f6c3-ad65-439d-b00c-0d90ad3af88d)
 
+# Étape 4 : Commit et le push 
+En résumé, le `"commit"` consiste à sauvegarder localement les modifications de votre code source, tandis que le `"push" `consiste à télécharger ces modifications vers un référentiel Git distant pour les partager avec d'autres développeurs. Cela garantit que votre code est toujours à jour et accessible à toute l'équipe, facilitant ainsi la collaboration et la gestion des versions dans Talend.
+* Commit:
+Un "commit" est l'action de sauvegarder les modifications apportées à un job ou à un projet dans un référentiel Git local.
+Lorsque vous effectuez un commit, vous créez une nouvelle version (commit) de votre code source. Chaque commit est accompagné d'un message descriptif qui explique les modifications apportées.
+Les commits servent à garder une trace de l'historique des modifications effectuées sur votre code source, ce qui facilite la collaboration et la gestion des versions.
 
+* Push:
+Un "push" est l'action de télécharger (pousser) les commits effectués localement vers un référentiel Git distant, tel que celui hébergé sur une plateforme comme GitHub, GitLab, ou Bitbucket.
+Lorsque vous effectuez un push, vous mettez à jour le référentiel distant avec les derniers commits que vous avez effectués localement. Cela permet aux autres membres de l'équipe d'accéder aux modifications que vous avez apportées.
+Le push est essentiel pour la collaboration en équipe, car il permet à tous les membres de travailler sur la même base de code partagée.
 
+Voici ce qu'il faut faire pour effectuer cette opération: 
 
+![Commit & Push](https://github.com/kader19999/XSS/assets/144103372/9225176f-45a0-4db3-b987-90b49776eaa5)
+
+# Étape 5 : Jenkins
+
+* **Jenkins** simplifie le processus de développement logiciel en automatisant des tâches essentielles telles que la construction, les tests et le déploiement, ce qui contribue à accélérer le développement, à améliorer la qualité du code et à faciliter la collaboration au sein des équipes de développement.
+
+* Pour installation de Jenkins je mis a votre disposition l'url suivant : _https://www.jenkins.io/doc/book/installing/windows/_
+
+## Configuration de Jenkins
+
+Pour accéder au serveur Jenkins, lancez un navigateur et saisissez _http://localhost:8080_
 
 
 
