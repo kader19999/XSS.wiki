@@ -58,7 +58,7 @@ La mise d'un processus CICD passe par plusieurs étapes, dans cette partie je va
 
 * **Configurer le tRowGenerator** : Double-cliquez sur le composant `tRowGenerator` pour ouvrir ses paramètres. Vous pouvez spécifier les colonnes de données que vous souhaitez générer, les valeurs initiales, les expressions, etc.
 
-* **Ajout du Composant tMap **: Faites glisser et déposez le composant `tMap` depuis la palette de composants vers la zone de travail du job.
+* **Ajout du Composant tMap**: Faites glisser et déposez le composant `tMap` depuis la palette de composants vers la zone de travail du job.
 
 * **Configurer le tMap :** Double-cliquez sur le composant tMap pour ouvrir son éditeur. Dans le tMap, vous pouvez effectuer des transformations de données, renommer des colonnes, filtrer des données, etc.
 
@@ -351,7 +351,28 @@ Exécuter ce script pour créer votre premier pipeline
 
 The parameters you need to configure are listed below:
 
-![image](https://github.com/kader19999/XSS/assets/144103372/54e2231f-790f-4efb-8c83-4e02ec5fceaf)
+`* CI_BUILDER_VERSION: 8.0.4`
+`* PROJECT_TO_BUILD: CICD_DEMO`
+`* JOBS_TO_BUILD: jobs/process/j01_0.1`
+`* GIT_PROJECT_LIST: CICD_DEMO;https://github.com/kader19999/CICD_DEMO;main`
+`* GIT_CREDENTIALS_ID: git_talend`
+`* TALEND_CI_INSTALL_CONFIG: `
+`* TALEND_CI_RUN_CONFIG:  -Dlicense.path=license`
+`*  -Dtalend.studio.p2.base=https://update.talend.com/Studio/8/base`
+`*  -Dtalend.studio.p2.update=https://update.talend.com/Studio/8/updates/latest`
+`*  -Dorg.slf4j.simpleLogger.showDateTime=true`
+`*  -Dorg.slf4j.simpleLogger.dateTimeFormat=HH:mm:ss,SSS`
+`* TALEND_CI_BUILD_OPTIONS: -Dservice.url=https://tmc.eu.cloud.talend.com/inventory`
+`* -Dcloud.token=ab-LuSh_RwitaAiY_HPU6XAtjsC_cx2eo1E7o4iV7qh5UJThy_X1X1Yrwd30CVnO`
+`* -Dcloud.publisher.screenshot=true`
+`* -Dcloud.publisher.environment=default`
+`* -Dcloud.publisher.workspace=Personal`
+`* MVN_GOALS: clean deploy -Dmaven.test.skip=true -Pcloud-publisher`
+`* MVN_EXTRA_PARAMS: `
+`* M2_HOME: null`
+`* mavenToUse: M3`
+`* maven_settings: maven_settings`
+
 * **Important**
 * CI_BUILDER_VERSION: enter 8.0.4
 * GIT_CREDENTIALS_ID: enter git_talend
@@ -368,4 +389,7 @@ Blue Ocean offre une expérience utilisateur améliorée pour Jenkins, avec une 
 
 ![image](https://github.com/kader19999/XSS/assets/144103372/fb16211c-8fd1-447b-9848-4dfc21e1dcbe)
 
+
+# Contact 
+Email:`bagtache99@gmail.com`
 
